@@ -1,0 +1,1 @@
+1. add [device authorization grant](https://datatracker.ietf.org/doc/html/rfc8628)
