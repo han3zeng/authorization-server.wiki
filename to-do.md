@@ -1,1 +1,7 @@
+
+## To Do List 
 1. add [device authorization grant](https://datatracker.ietf.org/doc/html/rfc8628)
+
+
+## Resource Server
+* [cookie vs localstorage](https://stackoverflow.com/questions/54258233/do-i-have-to-store-tokens-in-cookies-or-localstorage-or-session)
