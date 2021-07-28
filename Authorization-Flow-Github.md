@@ -26,7 +26,8 @@
   - step 11
     * 
   - step 12
-    * set access token in cookie  
+    * auth server set access token in cookie
+    * front end web app store user profile in localstorage
 
 
 ## Refs
