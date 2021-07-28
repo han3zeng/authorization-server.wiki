@@ -3,5 +3,5 @@
 * [implementation - graphql](https://www.graphql.college/implementing-github-oauth-flow)
 
 ## Google
-* [step by step official](https://developers.google.com/identity/gsi/web/guides/personalized-button)
+* [step by step official](https://developers.google.com/identity/gsi/web/guides/overview)
 * [credential](https://developers.google.com/identity/gsi/web/reference/js-reference#credential)
