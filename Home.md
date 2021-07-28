@@ -5,3 +5,4 @@
 ## Google
 * [step by step official](https://developers.google.com/identity/gsi/web/guides/overview)
 * [credential](https://developers.google.com/identity/gsi/web/reference/js-reference#credential)
+* [code sample](https://developers.google.com/identity/protocols/oauth2/web-server)
