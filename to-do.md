@@ -2,6 +2,7 @@
 ## To Do List 
 1. add [device authorization grant](https://datatracker.ietf.org/doc/html/rfc8628)
 2. refactor flow to like hackmd.io sigin process
+3. check with jwt format (https://jwt.io/)
 
 
 ## Resource Server
