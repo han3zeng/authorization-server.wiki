@@ -1,8 +1,32 @@
 ## Diagram
 * src [Diagram](https://drive.google.com/file/d/1nBWTlk74tZHq4tnId3_jBjjAE_L_7vBU/view?usp=sharing)
 
-* steps
-  1. 
+* detail with each step
+  - step 1
+    * create a state with csrfKey which is used for preventing CSRF
+  - step 2
+    * return authorization code in query string
+    * check if the csrfKey is consistent
+  - step 3
+    * authorization code in body
+  - step 4
+    * return access token in body
+  - step 5
+    * request user profile with access token in Authorization header
+  - step 6
+    * 
+  - step 7
+    * the user schema includes access token 
+  - step 8
+    * access token in body
+  - step 9
+    * access token in Authorization header
+  - step 10
+    * fetch profile that matched with access token
+  - step 11
+    * 
+  - step 12
+    * set access token in cookie  
 
 
 ## Refs
