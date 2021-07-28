@@ -4,3 +4,4 @@
 
 ## Google
 * [step by step official](https://developers.google.com/identity/gsi/web/guides/personalized-button)
+* [credential](https://developers.google.com/identity/gsi/web/reference/js-reference#credential)
