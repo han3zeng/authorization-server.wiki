@@ -5,6 +5,7 @@
   - step 1
     * create a state with csrfKey which is used for preventing CSRF
     * request with client_id
+    * oatuh-provider provide customized authorization page for user to authorize web app
   - step 2
     * return authorization code in query string
     * check if the csrfKey is consistent
