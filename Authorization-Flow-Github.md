@@ -4,11 +4,13 @@
 * detail with each step
   - step 1
     * create a state with csrfKey which is used for preventing CSRF
+    * request with client_id
   - step 2
     * return authorization code in query string
     * check if the csrfKey is consistent
   - step 3
     * authorization code in body
+    * request access token with client_secret
   - step 4
     * return access token in body
   - step 5
