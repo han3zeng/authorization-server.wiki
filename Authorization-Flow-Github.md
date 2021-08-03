@@ -8,6 +8,7 @@
   - step 2
     * return authorization code in query string
     * check if the csrfKey is consistent
+    * redirect page based on redirect_uri
   - step 3
     * authorization code in body
     * request access token with client_secret
