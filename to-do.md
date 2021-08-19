@@ -4,6 +4,8 @@
 2. refactor flow to like hackmd.io sigin process
 3. check with jwt format (https://jwt.io/)
 4. content security policy
+5. test case
+6. error handling (log)
 
 ## Resource Server
 * [cookie vs localstorage](https://stackoverflow.com/questions/54258233/do-i-have-to-store-tokens-in-cookies-or-localstorage-or-session)
