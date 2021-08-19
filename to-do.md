@@ -3,7 +3,7 @@
 1. add [device authorization grant](https://datatracker.ietf.org/doc/html/rfc8628)
 2. refactor flow to like hackmd.io sigin process
 3. check with jwt format (https://jwt.io/)
-
+4. content security policy
 
 ## Resource Server
 * [cookie vs localstorage](https://stackoverflow.com/questions/54258233/do-i-have-to-store-tokens-in-cookies-or-localstorage-or-session)
