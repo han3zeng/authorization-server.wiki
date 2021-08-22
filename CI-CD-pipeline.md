@@ -1,7 +1,7 @@
 ## CI CD Pipeline
 * my experience from portfolio-and-trial
   * gihub -> travisCI -> app engine
-    * github for merge
+    * github push
     * travisCI
       * test and build
       * deploy
