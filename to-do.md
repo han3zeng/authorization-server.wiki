@@ -8,6 +8,7 @@
 6. error handling (log)
 7. deploy to vpc network (google cloud)
 8. setTimeout for invalid authcode
+9. move testing to github action (to complete ci flow)
 
 ## Resource Server
 * [cookie vs localstorage](https://stackoverflow.com/questions/54258233/do-i-have-to-store-tokens-in-cookies-or-localstorage-or-session)
