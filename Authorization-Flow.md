@@ -1,4 +1,4 @@
-## Github
+## Github / Google
 
 #### Diagram
 * src [Diagram](https://drive.google.com/file/d/1nBWTlk74tZHq4tnId3_jBjjAE_L_7vBU/view?usp=sharing)
@@ -40,3 +40,16 @@
 #### Refs
 * [auth flow - oracle](https://docs.oracle.com/cd/E50612_01/doc.11122/oauth_guide/content/oauth_flows.html)
 * [auth flow - howtodoinjava](https://howtodoinjava.com/spring-boot2/oauth2-auth-server/)
+
+
+## Account
+
+#### Steps
+1. 
+2. 
+  * store password in hash
+  * the url in email includes redirect path and authorization code in query string
+3. 
+  * web app send auth code in body to authorization server
+4.
+  * auth server return accessToken in response body
