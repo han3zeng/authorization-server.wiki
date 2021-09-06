@@ -1,1 +1,0 @@
-* [how to validate ID token](https://developers.google.com/identity/protocols/oauth2/openid-connect#validatinganidtoken)
