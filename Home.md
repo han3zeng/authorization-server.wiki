@@ -34,3 +34,9 @@
 * refs
   * [Build and Deploy Manually](https://cloud.google.com/run/docs/quickstarts/build-and-deploy/nodejs)
   * [Continuous Deployment with cloud build](https://cloud.google.com/run/docs/continuous-deployment-with-cloud-build)
+
+## Terms
+* OAuth: a protocol for authorization
+* JWT: a token format
+* Bearer Token: a type of token
+* access token: the token that is used for authorization
