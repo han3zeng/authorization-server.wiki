@@ -11,6 +11,9 @@
   * [google OAuth scope](https://developers.google.com/identity/protocols/oauth2/scopes)
   * [how to validate ID token](https://developers.google.com/identity/protocols/oauth2/openid-connect#validatinganidtoken)
 
+## Database
+* how to set up and connect to Atlas: [ref](https://www.freecodecamp.org/news/get-started-with-mongodb-atlas/)
+
 
 ## CI/CD Pipeline
 * my experience from portfolio-and-trial
