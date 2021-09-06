@@ -1,4 +1,4 @@
-## Implementation References
+## OAuth Implementation References
 
 * Github
   * [step by step - official](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
@@ -9,6 +9,7 @@
   * [credential](https://developers.google.com/identity/gsi/web/reference/js-reference#credential)
   * [code sample](https://developers.google.com/identity/protocols/oauth2/web-server)
   * [google OAuth scope](https://developers.google.com/identity/protocols/oauth2/scopes)
+  * [how to validate ID token](https://developers.google.com/identity/protocols/oauth2/openid-connect#validatinganidtoken)
 
 
 ## CI/CD Pipeline
