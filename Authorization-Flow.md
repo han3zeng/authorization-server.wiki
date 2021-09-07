@@ -44,6 +44,9 @@
 
 ## Account
 
+#### Diagram
+* [src](https://drive.google.com/file/d/17pM-gCTQn-0dTNMwttlbvdBn33FL-aSk/view?usp=sharing)
+
 #### Steps
 - step 1
   * with email, name, password
