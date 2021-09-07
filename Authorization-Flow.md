@@ -33,7 +33,7 @@
   - step 11
     * 
   - step 12
-    * auth server set access token in cookie
+    * resource server set access token in cookie
     * front end web app store user profile in localstorage
 
 
