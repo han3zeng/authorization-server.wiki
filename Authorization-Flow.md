@@ -45,11 +45,36 @@
 ## Account
 
 #### Steps
-1. 
-2. 
+- step 1
+  * with email, name, password
+
+- step 2
   * store password in hash
-  * the url in email includes redirect path and authorization code in query string
-3. 
-  * web app send auth code in body to authorization server
-4.
-  * auth server return accessToken in response body
+  * the pending user will be used to validate auth code later
+
+- step 3
+  * email url include
+    * redirect path
+    * query string
+      * state
+        * `{ service: account }`
+      * auth code
+- step 4
+  * auth code in request body
+
+- step 5
+  * create access token
+  * delete pendingUser
+  * create a user
+
+- step 6
+  * 
+
+- step 7
+  * pass access token via Authorization header
+
+- step 9
+  * set access token in cookie
+
+- step 10
+  * front end web app store user profile in localStorage
