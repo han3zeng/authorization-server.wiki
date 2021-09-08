@@ -3,7 +3,7 @@
   * github auth state
   * [CSRF token](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
   * SameSite = strict in cookie 
-  * [Content Security Policy](https://github.com/han3zeng/web_knowledge/blob/master/security/so-far-for-what-i-know.md)
+  * Content Security Policy
 
 #### prevent xss
   * store token in cookie with httpOnly flag on
@@ -28,4 +28,4 @@
 
 
 ## Refs
-* check my note for security related knowledge and implementation: [ref]()
+* check my note for security related knowledge and implementation: [ref](https://github.com/han3zeng/web_knowledge/blob/master/security/so-far-for-what-i-know.md)
