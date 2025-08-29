@@ -31,10 +31,11 @@ The user must log in with their GitHub account (authentication) and explicitly a
    * If they accept, GitHub issues your app a temporary `code`, which your app exchanges (with its `client_secret`) for an **access token**.
    * That access token is what your app then uses to authenticate API calls *as that user*.
 
----
+
 
 - References
    - [authentication](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authenticating-to-the-rest-api-with-an-oauth-app)
+---
 
 #### Diagram
 * src [Diagram](https://drive.google.com/file/d/1nBWTlk74tZHq4tnId3_jBjjAE_L_7vBU/view?usp=sharing)
