@@ -81,10 +81,10 @@ The user must log in with their GitHub account (authentication) and explicitly a
 
 ## Account
 
-#### Diagram
+### Diagram
 * [src](https://drive.google.com/file/d/17pM-gCTQn-0dTNMwttlbvdBn33FL-aSk/view?usp=sharing)
 
-#### Steps
+### Steps
 - step 1
   * with email, name, password
 
@@ -118,3 +118,11 @@ The user must log in with their GitHub account (authentication) and explicitly a
 
 - step 10
   * front end web app store user profile in localStorage
+
+
+### TODO
+Step 8. “Return access token” (to Web App)
+
+- Best practice: do not return raw GitHub tokens to frontend. Instead, issue your own session token or JWT for your frontend. If you pass GitHub’s access token directly, you risk exposing your GitHub credentials in the browser.
+
+- Fix: Describe this as “Return session token (or set cookie)”, not “Return access token”.
