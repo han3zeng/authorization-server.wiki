@@ -37,10 +37,10 @@ The user must log in with their GitHub account (authentication) and explicitly a
    - [authentication](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authenticating-to-the-rest-api-with-an-oauth-app)
 ---
 
-#### Diagram
+### Diagram
 * src [Diagram](https://drive.google.com/file/d/1nBWTlk74tZHq4tnId3_jBjjAE_L_7vBU/view?usp=sharing)
 
-#### Steps
+### Steps
 * detail with each step
   - step 1
     * create a state with csrfKey which is used for preventing CSRF
@@ -73,8 +73,14 @@ The user must log in with their GitHub account (authentication) and explicitly a
     * resource server set access token in cookie
     * front end web app store user profile in localstorage
 
+### TODO
+Step 8. “Return access token” (to Web App)
 
-#### Refs
+- Best practice: do not return raw GitHub tokens to frontend. Instead, issue your own session token or JWT for your frontend. If you pass GitHub’s access token directly, you risk exposing your GitHub credentials in the browser.
+
+- Fix: Describe this as “Return session token (or set cookie)”, not “Return access token”.
+
+### Refs
 * [auth flow - oracle](https://docs.oracle.com/cd/E50612_01/doc.11122/oauth_guide/content/oauth_flows.html)
 * [auth flow - howtodoinjava](https://howtodoinjava.com/spring-boot2/oauth2-auth-server/)
 
@@ -120,9 +126,3 @@ The user must log in with their GitHub account (authentication) and explicitly a
   * front end web app store user profile in localStorage
 
 
-### TODO
-Step 8. “Return access token” (to Web App)
-
-- Best practice: do not return raw GitHub tokens to frontend. Instead, issue your own session token or JWT for your frontend. If you pass GitHub’s access token directly, you risk exposing your GitHub credentials in the browser.
-
-- Fix: Describe this as “Return session token (or set cookie)”, not “Return access token”.
