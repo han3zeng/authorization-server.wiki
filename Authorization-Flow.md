@@ -1,5 +1,41 @@
 ## Github / Google
 
+### Premise
+Before our app can act on behalf of a user, two things must happen:
+
+1. App registration & authentication:
+Our app is registered on GitHub, giving it a client_id (public identifier) and client_secret (like a password). The app later uses these to authenticate itself when exchanging the authorization code for an access token.
+
+2. User authentication & authorization:
+The user must log in with their GitHub account (authentication) and explicitly approve the scopes our app requests (authorization). Only then does GitHub give our app an access token tied to that user.
+
+---
+
+
+### What actually happens
+
+1. **App registration (not really “authentication”)**
+
+   * You register your app on GitHub to get a `client_id` and `client_secret`.
+   * This is **app identification and credentials setup**, not authentication per se.
+   * Later, your app uses `client_id` + `client_secret` to prove “I really am this registered OAuth App” when it exchanges a `code` for an `access_token`.
+
+2. **User authentication on GitHub**
+
+   * When the user is redirected to `https://github.com/login/oauth/authorize?...`, if they’re not signed in, GitHub asks them to log in with their GitHub account.
+   * This is the **user authentication step**: GitHub verifies *who the user is*.
+
+3. **User authorization (consent screen)**
+
+   * Still on GitHub, after login, the user sees a screen “Do you authorize this app to access XYZ scopes?”
+   * If they accept, GitHub issues your app a temporary `code`, which your app exchanges (with its `client_secret`) for an **access token**.
+   * That access token is what your app then uses to authenticate API calls *as that user*.
+
+---
+
+- References
+   - [authentication](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authenticating-to-the-rest-api-with-an-oauth-app)
+
 #### Diagram
 * src [Diagram](https://drive.google.com/file/d/1nBWTlk74tZHq4tnId3_jBjjAE_L_7vBU/view?usp=sharing)
 
